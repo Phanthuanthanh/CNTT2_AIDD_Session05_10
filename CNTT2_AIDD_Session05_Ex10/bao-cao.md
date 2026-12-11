@@ -1,7 +1,7 @@
 # Báo cáo S05 — Bài 10: Gỡ một hội thoại làm ba việc
 
 - Lớp CNTT2; thư mục nộp: CNTT2_AIDD_Session05_Ex10.
-- Repo đích: https://github.com/Phanthuanthanh/CNTT2_AIDD_Session05_10 — **chưa push, chờ người dùng xem và yêu cầu**.
+- Repo nộp: https://github.com/Phanthuanthanh/CNTT2_AIDD_Session05_10, nhánh main; người dùng đã xem kết quả và yêu cầu push.
 - Nền sản phẩm: starter-booking-app, không sao chép sản phẩm bài 05/07.
 - Kết quả lượt này: **hoàn thành và kiểm A; B/C chỉ bàn giao theo đúng phạm vi đề**.
 - Kiểm tra trình duyệt cuối: 2026-12-11T03:40:42.036Z UTC; Node.js 22.19.0, Chromium/Playwright.
@@ -96,6 +96,6 @@ Nếu muốn bỏ A về nền: xem diff trước rồi revert đúng commit A; 
 | Làm và commit một việc | A đã kiểm đạt, được tách khỏi commit nền |
 | Viết docs/handoff.md cho hai việc còn lại | Có B/C, trạng thái chưa bắt đầu và đủ ca tiếp tục |
 | Sản phẩm, ai-log theo mẫu, ảnh evidence | Đủ trong CNTT2_AIDD_Session05_Ex10 |
-| Link GitHub | Repo đích đã có; **chưa push theo yêu cầu chờ người dùng duyệt** |
+| Link GitHub | Người dùng đã yêu cầu push bộ bài lên nhánh main của repo bài 10 |
 
 Tất cả phần làm bài trong phạm vi lượt này đã hoàn thành. B/C không phải hai việc cần tự làm tiếp để “xong bài”: đề yêu cầu làm một việc và bàn giao hai việc còn lại. [Ai-log](ai-log.md) ghi các thao tác và giới hạn; không tuyên bố đã kiểm B/C như tính năng đã có, không thay đổi repo bài 05/07.

@@ -32,4 +32,4 @@ git diff HEAD^ HEAD -- CNTT2_AIDD_Session05_Ex10/app/src
 
 Diff mã sản phẩm chỉ được thay MyBookings.jsx cho A. Lời giao và handoff B/C nằm trong docs, không đồng nghĩa B/C đã được triển khai.
 
-Repository dự kiến: https://github.com/Phanthuanthanh/CNTT2_AIDD_Session05_10. Chỉ commit cục bộ; chờ người dùng xem và yêu cầu rồi mới push.
+Repository nộp: https://github.com/Phanthuanthanh/CNTT2_AIDD_Session05_10, nhánh main. Sau khi xem kết quả, người dùng đã yêu cầu push bộ bài. Commit triển khai A là 61844df; commit nền là f3db191. Cập nhật trạng thái nộp chỉ sửa tài liệu, không triển khai thêm B/C.
