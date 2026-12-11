@@ -4,7 +4,7 @@
 
 - Nền là starter-booking-app, không dùng sản phẩm Ex05/Ex07.
 - Cách làm: một hội thoại, xử lý từng mã việc; kiểm và commit trước khi chuyển mã. [Phân tích và so sánh](analysis.md).
-- A — tìm nội dung ở Lịch của tôi: được chọn để triển khai lượt này; kết quả cuối xem [báo cáo](../bao-cao.md) và lịch sử commit. Không tự làm lại A khi nhận B/C.
+- **A — DONE**: tìm nội dung ở Lịch của tôi đã kiểm đạt 16 ca và được tách thành commit riêng có tiêu đề “feat: add title search to My bookings”; kết quả xem [báo cáo](../bao-cao.md). Không tự làm lại A khi nhận B/C.
 - **B — NOT_STARTED**: chưa có bộ chọn ngày hoặc số lịch trên thẻ phòng, API không được đổi cho B.
 - **C — NOT_STARTED**: heading hiện vẫn là Đặt phòng họp, chưa đổi thành Đặt phòng mới.
 - Người nhận phải chọn rõ B hoặc C; không suy luận từ câu “làm tiếp”. Không làm cả hai trong một commit.

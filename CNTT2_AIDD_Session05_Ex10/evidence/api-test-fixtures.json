@@ -1,0 +1,90 @@
+{
+  "fixtures": [
+    {
+      "roomId": 1,
+      "owner": "Nam",
+      "title": "EX10-1796960437394-Review Search",
+      "date": "2030-01-02",
+      "startTime": "10:00",
+      "endTime": "11:00"
+    },
+    {
+      "roomId": 2,
+      "owner": "Hà",
+      "title": "EX10-1796960437394-Review Search Ha",
+      "date": "2030-01-02",
+      "startTime": "10:00",
+      "endTime": "11:00"
+    },
+    {
+      "roomId": 1,
+      "owner": "Nam",
+      "title": "EX10-1796960437394-Review Search cancelled",
+      "date": "2030-01-02",
+      "startTime": "12:00",
+      "endTime": "13:00"
+    }
+  ],
+  "cancelled": {
+    "id": 6,
+    "roomId": 1,
+    "roomName": "Phòng Sen",
+    "owner": "Nam",
+    "title": "EX10-1796960437394-Review Search cancelled",
+    "date": "2030-01-02",
+    "startTime": "12:00",
+    "endTime": "13:00"
+  },
+  "active": [
+    {
+      "id": 1,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "Họp nhóm tuần",
+      "date": "2026-12-14",
+      "startTime": "09:00",
+      "endTime": "10:00"
+    },
+    {
+      "id": 3,
+      "roomId": 2,
+      "roomName": "Phòng Trúc",
+      "owner": "Hà",
+      "title": "Phỏng vấn",
+      "date": "2026-12-14",
+      "startTime": "13:30",
+      "endTime": "14:30"
+    },
+    {
+      "id": 2,
+      "roomId": 3,
+      "roomName": "Phòng Mai",
+      "owner": "Nam",
+      "title": "Demo cho khách",
+      "date": "2026-12-15",
+      "startTime": "14:00",
+      "endTime": "15:30"
+    },
+    {
+      "id": 4,
+      "roomId": 1,
+      "roomName": "Phòng Sen",
+      "owner": "Nam",
+      "title": "EX10-1796960437394-Review Search",
+      "date": "2030-01-02",
+      "startTime": "10:00",
+      "endTime": "11:00"
+    },
+    {
+      "id": 5,
+      "roomId": 2,
+      "roomName": "Phòng Trúc",
+      "owner": "Hà",
+      "title": "EX10-1796960437394-Review Search Ha",
+      "date": "2030-01-02",
+      "startTime": "10:00",
+      "endTime": "11:00"
+    }
+  ]
+}

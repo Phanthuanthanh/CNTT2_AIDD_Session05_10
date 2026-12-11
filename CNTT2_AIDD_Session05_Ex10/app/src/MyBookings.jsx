@@ -22,6 +22,9 @@ export default function MyBookings({onBookRoom}) {
   const [editStartTime, setEditStartTime] = useState('');
   const [editEndTime, setEditEndTime] = useState('');
   const [editError, setEditError] = useState('');
+  const [query, setQuery] = useState('');
+  const normalizedQuery = query.trim().toLocaleLowerCase('vi');
+  const visibleBookings = bookings.filter((booking) => booking.title.toLocaleLowerCase('vi').includes(normalizedQuery));
 
   useEffect(() => {
     let active = true;
@@ -117,19 +120,31 @@ export default function MyBookings({onBookRoom}) {
     return <p className="status-text">Đang tải lịch đặt phòng...</p>;
   }
 
+  if (error && bookings.length === 0) {
+    return <p role="alert" className="error-text">{error}</p>;
+  }
+
   return (
     <section className="my-bookings">
       {error && <p className="error-text">{error}</p>}
-      {bookings.length === 0 ? (
+      <label htmlFor="booking-search">
+        Tìm theo nội dung
+        <input id="booking-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} />
+      </label>
+      {bookings.length === 0 && !normalizedQuery ? (
         <div className="empty-state">
           <p>Bạn chưa có lịch đặt phòng nào.</p>
           <button type="button" className="btn-primary" onClick={onBookRoom}>
             Đặt phòng
           </button>
         </div>
+      ) : visibleBookings.length === 0 ? (
+        <div className="empty-state" role="status">
+          <p>Không tìm thấy lịch phù hợp</p>
+        </div>
       ) : (
         <div className="booking-list">
-          {bookings.map((booking) => {
+          {visibleBookings.map((booking) => {
             const isEditing = editingId === booking.id;
             const isConfirming = confirmingId === booking.id;
 

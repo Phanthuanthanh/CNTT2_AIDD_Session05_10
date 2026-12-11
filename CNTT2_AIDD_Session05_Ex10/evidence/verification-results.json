@@ -1,0 +1,155 @@
+{
+  "timestamp": "2026-12-11T03:40:42.036Z",
+  "activeTask": "A",
+  "checks": [
+    {
+      "name": "A1 Initial list",
+      "pass": true,
+      "actions": "Mở Lịch của tôi, ô tìm trống; đối chiếu thẻ với GET bookings của Nam.",
+      "evidence": [
+        "02-search-all.png"
+      ],
+      "realApi": true
+    },
+    {
+      "name": "A2 Live filter",
+      "pass": true,
+      "actions": "Gõ D rồi EMO, chưa Enter hoặc bấm tìm; danh sách lọc ngay.",
+      "evidence": [
+        "03-search-DEMO.png"
+      ]
+    },
+    {
+      "name": "A3 Case insensitive",
+      "pass": true,
+      "actions": "Đổi DEMO thành demo; cả hai đều tìm thấy Demo cho khách.",
+      "evidence": [
+        "03-search-DEMO.png",
+        "04-search-demo.png"
+      ]
+    },
+    {
+      "name": "A4 Vietnamese case",
+      "pass": true,
+      "actions": "Gõ hỌP, tìm đúng Họp nhóm tuần, giữ dấu tiếng Việt.",
+      "evidence": [
+        "05-search-hOP.png"
+      ]
+    },
+    {
+      "name": "A5 Outer spaces",
+      "pass": true,
+      "actions": "Gõ từ khóa có khoảng trắng hai đầu, vẫn tìm DEMO.",
+      "evidence": []
+    },
+    {
+      "name": "A6 Linh exact message",
+      "pass": true,
+      "actions": "Gõ từ khóa không khớp; xác nhận đúng chuỗi Không tìm thấy lịch phù hợp.",
+      "evidence": [
+        "06-no-match.png"
+      ]
+    },
+    {
+      "name": "A7 Clear filter",
+      "pass": true,
+      "actions": "Xóa từ khóa, danh sách và thứ tự ban đầu được khôi phục.",
+      "evidence": [
+        "02-search-all.png"
+      ]
+    },
+    {
+      "name": "A8 Title only and no request per key",
+      "pass": true,
+      "actions": "Tìm tên phòng Phòng Sen và người Nam không ra vì không nằm trong nội dung; kiểm không gọi API lại khi gõ.",
+      "evidence": [
+        "06-no-match.png"
+      ],
+      "readsBeforeTyping": 1,
+      "readsAfterTyping": 1
+    },
+    {
+      "name": "A9 Owner and cancelled isolation",
+      "pass": true,
+      "actions": "Tạo lịch Nam/Hà có cùng từ khóa và hủy một lịch Nam; mở lại, tìm ReVIEW sEARCH chỉ thấy lịch Nam còn hiệu lực.",
+      "evidence": [
+        "07-fixture-filter.png"
+      ],
+      "realApi": true
+    },
+    {
+      "name": "A10 Reschedule filtered booking",
+      "pass": true,
+      "actions": "Trong kết quả lọc, đổi lịch thử sang 10:30–11:30; API 200 và từ khóa vẫn giữ nguyên.",
+      "evidence": [
+        "08-filtered-reschedule.png"
+      ],
+      "rescheduled": {
+        "id": 7,
+        "roomId": 1,
+        "roomName": "Phòng Sen",
+        "owner": "Nam",
+        "title": "EX10-1796960437394-Review Search",
+        "date": "2030-01-02",
+        "startTime": "10:30",
+        "endTime": "11:30"
+      },
+      "realApi": true
+    },
+    {
+      "name": "A11 Cancel filtered booking",
+      "pass": true,
+      "actions": "Thử Giữ lại rồi xác nhận hủy kết quả lọc; API 200, thẻ mất và hiện thông báo không khớp.",
+      "evidence": [
+        "09-filtered-cancel.png"
+      ],
+      "realApi": true
+    },
+    {
+      "name": "Scope B and C untouched",
+      "pass": true,
+      "actions": "Mở Phòng họp: chưa có bộ chọn ngày/số lịch; bấm đặt phòng Sen: heading vẫn Đặt phòng họp và đúng ID phòng.",
+      "evidence": [
+        "10-B-not-implemented.png",
+        "11-C-not-implemented.png"
+      ]
+    },
+    {
+      "name": "Empty and search states",
+      "pass": true,
+      "actions": "Mô phỏng GET Nam=[]: ô trống hiện chưa có lịch; khi gõ demo, hiện đúng không tìm thấy lịch phù hợp.",
+      "evidence": [
+        "12-no-bookings.png"
+      ],
+      "simulated": true
+    },
+    {
+      "name": "Load error distinct",
+      "pass": true,
+      "actions": "Mô phỏng GET Nam=503; lỗi tải không bị trình bày thành không có lịch hoặc tìm không ra.",
+      "evidence": [
+        "13-api-error.png"
+      ],
+      "simulated": true
+    },
+    {
+      "name": "Loading retained",
+      "pass": true,
+      "actions": "Giữ chậm GET thật để thấy trạng thái đang tải, sau đó cho phản hồi qua.",
+      "evidence": [
+        "14-loading.png"
+      ],
+      "simulatedDelay": true
+    },
+    {
+      "name": "Mobile and browser errors",
+      "pass": true,
+      "actions": "Ở 390px tìm demo; không tràn ngang, không có lỗi JavaScript không được xử lý.",
+      "evidence": [
+        "15-mobile-search.png"
+      ],
+      "pageErrors": []
+    }
+  ],
+  "pageErrors": []
+}
